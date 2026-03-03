@@ -7,7 +7,7 @@ cask "librelook" do
   desc "Break reminder and wellness app that reduces eye strain and promotes healthy work habits"
   homepage "https://github.com/christyjacob4/librelook"
 
-  app "lookaway.app", target: "Librelook.app"
+  app "librelook.app", target: "Librelook.app"
 
   uninstall quit: "orionlabs.work.librelook"
 
