@@ -16,6 +16,10 @@ cask "eyezen" do
 
   app "Eyezen.app"
 
+  preflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/Eyezen.app"]
+  end
+
   uninstall quit: "orionlabs.work.eyezen"
 
   zap trash: [
@@ -27,8 +31,7 @@ cask "eyezen" do
   ]
 
   caveats <<~EOS
-    This build of Eyezen isn't notarized by Apple yet. The first time you open it,
-    macOS will refuse; open System Settings › Privacy & Security and click
-    "Open Anyway" next to Eyezen. You only need to do this once.
+    Eyezen isn't notarized by Apple yet, so macOS would refuse to open it. This cask
+    removes the mark macOS puts on downloads, so Eyezen opens without Apple's check.
   EOS
 end
