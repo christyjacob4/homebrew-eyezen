@@ -1,6 +1,6 @@
 cask "eyezen" do
-  version "1.0.0"
-  sha256 "79ff97ea3878e4d7a33cafeb41edc8d7104ff42e0d1195146e03638c36ef1865"
+  version "1.0.1"
+  sha256 "55238ebdaaa2aed41b04e6af63be820f77483c07b7d7d11e0b7e4bbb5cafece9"
 
   url "https://github.com/christyjacob4/eyezen-releases/releases/download/v#{version}/Eyezen.dmg"
   name "Eyezen"
